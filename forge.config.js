@@ -37,6 +37,7 @@ module.exports = {
     {
       name: "@electron-forge/plugin-webpack",
       config: {
+        devServer: { hot: false, liveReload: false, client: false },
         mainConfig: "./webpack.main.config.js",
         renderer: {
           config: "./webpack.renderer.config.js",
