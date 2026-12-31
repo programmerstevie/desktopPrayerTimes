@@ -41,7 +41,7 @@
           inherit (finalAttrs) pname version src;
           pnpm = pnpmFor pkgs;
           fetcherVersion = 4;
-          hash = pkgs.lib.fakeHash;
+          hash = "sha256-LFoAZywGsEQtHz/PFeWra7TmCwkAHSwWzcouQML7Esw=";
         };
 
         env.ELECTRON_SKIP_BINARY_DOWNLOAD = "1";
@@ -49,7 +49,7 @@
 
         buildPhase = ''
           runHook preBuild
-          pnpm run build
+          pnpm run package
           runHook postBuild
         '';
 
